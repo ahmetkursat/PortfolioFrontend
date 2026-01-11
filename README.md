@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 Portfolio Sitesi
 
-## Getting Started
+Modern ve şık bir portfolio sitesi. Next.js 15, TypeScript ve Tailwind CSS ile geliştirildi.
 
-First, run the development server:
+## 🚀 Canlı Demo
+
+[Siteyi Görüntüle](https://portfolio-site-xxxx.vercel.app)
+
+## ✨ Özellikler
+
+- ⚡ Next.js 15 App Router
+- 🎨 Tailwind CSS ile modern tasarım
+- 📱 Tam mobil uyumlu (responsive)
+- 🎯 TypeScript ile tip güvenliği
+- 🌈 Animasyonlu bileşenler
+- 📧 Çalışan iletişim formu
+- 🚀 Vercel'de deploy
+
+## 🛠️ Teknolojiler
+
+- **Framework**: Next.js 15
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Deployment**: Vercel
+- **Version Control**: Git & GitHub
+
+## 📦 Kurulum
 
 ```bash
+# Repo'yu klonla
+git clone https://github.com/SENIN-USERNAME/portfolio-site.git
+
+# Klasöre gir
+cd portfolio-site
+
+# Bağımlılıkları yükle
+npm install
+
+# Development server'ı başlat
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcıda [http://localhost:3000](http://localhost:3000) adresini aç.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Proje Yapısı
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+portfolio-site/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx          # Ana sayfa
+│   │   ├── layout.tsx        # Layout
+│   │   └── globals.css       # Global stiller
+│   └── components/
+│       ├── Navbar.tsx        # Navigasyon
+│       ├── Hero.tsx          # Hero section
+│       ├── Projects.tsx      # Projeler
+│       ├── Skills.tsx        # Yetenekler
+│       └── Contact.tsx       # İletişim
+├── public/                   # Statik dosyalar
+└── package.json
+```
 
-## Learn More
+## 🎨 Özelleştirme
 
-To learn more about Next.js, take a look at the following resources:
+### 1. Kişisel Bilgileri Güncelle
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`src/app/page.tsx` dosyasında:
+```typescript
+<Hero 
+  name="Senin Adın"
+  title="Unvanın"
+  description="Açıklaman"
+/>
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 2. Projeleri Güncelle
 
-## Deploy on Vercel
+`src/components/Projects.tsx` dosyasında `projects` array'ini düzenle.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 3. Yetenekleri Güncelle
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`src/components/Skills.tsx` dosyasında `skills` array'ini düzenle.
+
+### 4. İletişim Bilgilerini Güncelle
+
+`src/components/Contact.tsx` dosyasında iletişim bilgilerini değiştir.
+
+## 📝 Lisans
+
+MIT License - İstediğin gibi kullanabilirsin!
+
+## 👤 İletişim
+
+- Website: [portfolyo-linkin]
+- GitHub: [@ahmetkursat]([https://github.com/username](https://github.com/ahmetkursat))
+- LinkedIn: [profil-linkin]
+
+---
+
+⭐ Bu projeyi beğendiysen yıldız vermeyi unutma!

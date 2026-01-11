@@ -87,14 +87,14 @@ export default function Contact() {
                 <ContactCard
                   icon="📧"
                   title="Email"
-                  value="hello@example.com"
-                  link="mailto:hello@example.com"
+                  value="ahmetkursadyildiz@gmail.com"
+                  link="mailto:ahmetkursadyildiz@gmail.com"
                 />
                 <ContactCard
                   icon="📱"
                   title="Telefon"
-                  value="+90 555 123 45 67"
-                  link="tel:+905551234567"
+                  value="+90 541 347 43 80 "
+                  link="tel:+905413474380"
                 />
                 <ContactCard
                   icon="📍"
